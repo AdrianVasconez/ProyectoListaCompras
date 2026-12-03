@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lista de la Compra</string>
+    <string name="hint_item_name">Nombre del artículo</string>
+    <string name="hint_item_quantity">Cantidad</string>
+    <string name="btn_add_item">Añadir artículo</string>
+    <string name="btn_delete">Eliminar</string>
+    <string name="label_quantity">Cantidad: </string>
+    <string name="context_add">Añadir</string>
+    <string name="context_delete">Eliminar</string>
+    <string name="toast_empty_fields">Introduce el nombre y la cantidad</string>
+    <string name="toast_item_deleted">Artículo eliminado</string>
+
+    <string-array name="categories">
+        <item>Fruta y Verdura</item>
+        <item>Lácteos</item>
+        <item>Carne y Pescado</item>
+        <item>Limpieza</item>
+        <item>Otros</item>
+    </string-array>
+</resources>
